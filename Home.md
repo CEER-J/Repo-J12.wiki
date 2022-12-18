@@ -1,6 +1,6 @@
 
 #  Team Introduction
-## Team mentor : Krishna pai
+## Team mentor : Krishna Pai
 Hello everybody! Welcome to J-12 group. 
 |SL.no|Name|Branch|Place|Hobbies|Photos|
 |-----|----|------|-----|-------|------|
