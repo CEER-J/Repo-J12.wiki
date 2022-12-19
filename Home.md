@@ -1,7 +1,7 @@
 
 #  Team Introduction
-## Team mentor : Krishna Pai
-Hello everybody! Welcome to J-12 group. 
+## Team mentor : Krishna Pai sir
+Hello everybody! Welcome to J-12 group🤝
 |SL.no|Name|Branch|Place|Hobbies|Photos|
 |-----|----|------|-----|-------|------|
 |1|Ranjita Ambali|Computer Science Engg. |Bagalkot|Listening to music, reading books|![IMG_20221218_165506](https://user-images.githubusercontent.com/120120005/208336023-ffe22651-4094-44f2-be7d-9105131282fa.JPG)
