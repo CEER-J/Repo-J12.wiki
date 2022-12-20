@@ -1,6 +1,7 @@
 # Problem definition
 ## Need statement:
- Automatic Dispensing Machine: It is the machine which operates on automatically, minimize the work pressure and efforts of the humans.In recently it's very helpful.Many owners wants to buy this machine for packaging and disposing of materials.
+ Automatic Dispensing Machine:A retail store at Belagavi wants to set up multiple vending machines.But lacks the development of an automatic dispensing system.A retail store owner wants a machine that can automatically dispense the components in required quantities as
+desired by the customers.
 ## Questions and Answers:
 |SL.no|Questions|Answers|Objectives/Functions/Constraints|
 |-----|---------|-------|--------------------------------|
