@@ -1,6 +1,6 @@
 # Problem definition
 ## Need statement:
-### Automatic Dispensing Machine: It is the machine which operates on automatically, minimize the work pressure and efforts of the humans.In recently it's very helpful.Many owners wants to buy this machine for packaging and disposing of materials.
+ Automatic Dispensing Machine: It is the machine which operates on automatically, minimize the work pressure and efforts of the humans.In recently it's very helpful.Many owners wants to buy this machine for packaging and disposing of materials.
 ## Questions and Answers:
 |SL.no|Questions|Answers|Objectives/Functions/Constraints|
 |-----|---------|-------|--------------------------------|
