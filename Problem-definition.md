@@ -11,8 +11,6 @@ desired by the customers.
 ||What should be the dimension of the machine?|1feet×1feet×1feet|Constraint|
 ||What should be the cost of the machine?|Around ₹3000|Constraint|
 ||Do you want the machine to be user friendly?|Yes, the machine shoud be user friendly.|Objective|
-||What should be the weight of the machine?|Light weight.|Objective|
-||||should the machine have waterproof quality? |yes|function|
-||which benefits you are getting from dispenser? |fast working|objective|
-||do you provide any discount for this dispenser?|no it has fixed rate|objective|
-||do you need any special character in it? |yes it should have sensor to indicate on and off|function|
+||What should be the weight of your machine?|Light weight.|Objective|
+||Should the machine be waterproof? |yes|function|
+||Do you want to add any other specifications? |Yes, I want the machine  to have sensor so that it can indicate on and off|function|
