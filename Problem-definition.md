@@ -22,3 +22,10 @@ desired by the customers.
 |14|When do you want us to deliver this machine?|Within 3 months.|Constraint|
 |15|Do you want to add any other specifications?|Yes, I want the machine  to have sensor for indication.|Function|
 |16|Do you want any specific colour in the machine|Yes,I want the machine in black and white colour|Constraint|
+### Identified objectives
+|SL.no|Requirements|Objectives|
+|-----|------------|----------|
+|1|Chocolate dispensing machine|Which type of machine you want?|
+|2|Portable|Do you want machine should be fixed or portable?|
+|3|Light weight|What should be the weight of the machine?|
+|4|User friendly |Do you want machine should be user friendly?
