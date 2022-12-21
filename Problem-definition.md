@@ -40,6 +40,8 @@ Design an automated chocolate dispensing machine made of acrylic sheet and cardb
 |2|The cost should be 3000|
 |3|The machine should be delivered within three months|
 |4|The machine should be of black and white colour|
+## Problem definition: 2.2
+Design an automated dispensing machine of dimensions 1feet×1feet×1feet within 3 months under the budget ₹3000. The machine should be of the colour black and white.
 ## Identifying Client's Functions.
 |Sl.no|Functions|
 |-----|----------|
