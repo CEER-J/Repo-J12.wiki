@@ -11,7 +11,7 @@ desired by the customers.
 |3|Do yo want the machine to be fully automated or semi automated?|Fully Automated.|Function|
 |4|Do you want machine to be fixed or portable?|I want it to be portable.|Function|
 |5|Where do you want the machine to be placed?|I should be able to place it indoor as well as outdoor.|Objective|
-|6|Should the machine be able to absorb sunrays?|Yes, the machine should be able to make use of sunlight when placed outdoor|Function|
+|6|Should the machine be able to absorb sunrays?|Yes, the machine should be able to make use of sunlight when placed outdoor.|Function|
 |7|What should be the dimension of the machine?|1feet×1feet×1feet|Constraint|
 |8|What should be the cost of the machine?|Around ₹3000|Constraint|
 |9|Do you want the machine to be user friendly?|Yes, the machine shoud be user friendly.|Objective|
