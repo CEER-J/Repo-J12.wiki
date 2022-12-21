@@ -5,7 +5,7 @@ desired by the customers.
 ## Questions and Answers:
 |SL.no|Questions|Answers|Objectives/Functions/Constraints|
 |-----|---------|-------|--------------------------------|
-|1|What kind of dispensing machine are you looking for?|Iam looking for a chocolate dispensing machine.|Objective|
+|1|What do you want to dispense from the machine?|Iam in search of a chocolate dispensing machine.|Objective|
 |2|What kind of materials do you want to be used?|Acrylic sheets and cardboard.|Objective|
 |3|What kind of shape do you prefer?|Cube|Objective|
 |3|Do yo want the machine to be fully automated or semi automated?|Fully Automated.|Function|
