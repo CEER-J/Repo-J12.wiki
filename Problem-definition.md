@@ -33,12 +33,12 @@ desired by the customers.
 |6|The machine should be able to kept outdoor and indoor|
 ## Problem definition: 2.1
 Design an automated chocolate dispensing machine made of acrylic sheet and cardboard. The machine should be portable, user friendly and of light weight.
-## Identifying clients constraints. 
-|SL.no|constraints|
-|-----|constraints|
-|1|the dimension of machine should be 1 feet*1feet*1 feet|
-|2|the cost should be 3000|
+## Identifying client's constraints. 
+|SL.no|Constraints|
+|-----|-----------|
+|1|The dimension of machine should be 1 feet*1feet*1 feet|
+|2|The cost should be 3000|
 |3|The machine should be delivered within three months|
-|4|the machine should be of black and white colour|
+|4|The machine should be of black and white colour|
 
 
