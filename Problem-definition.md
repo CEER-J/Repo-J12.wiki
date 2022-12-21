@@ -26,6 +26,6 @@ desired by the customers.
 |SL.no|Objectives|
 |-----|----------|
 |1|The machine should be fully automatic|
-|2|The machine should be portable?|
+|2|The machine should be portable|
 |3|Light weight|What should be the weight of the machine|
 |4|User friendly |Do you want the machine to be user friendly?
