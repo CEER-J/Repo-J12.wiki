@@ -12,5 +12,5 @@ desired by the customers.
 ||What should be the cost of the machine?|Around ₹3000|Constraint|
 ||Do you want the machine to be user friendly?|Yes, the machine shoud be user friendly.|Objective|
 ||What should be the weight of your machine?|Light weight.|Objective|
-||Should the machine be waterproof? |yes|function|
-||Do you want to add any other specifications? |Yes, I want the machine  to have sensor so that it can indicate on and off|function|
+||Should the machine be waterproof? |Yes.|Function|
+||Do you want to add any other specifications? |Yes, I want the machine  to have sensor so that it can indicate on and off.|Function|
