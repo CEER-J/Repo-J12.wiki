@@ -20,4 +20,4 @@ desired by the customers.
 ||Do you want the machine to display descriptions of the item?|Yes, the machine should have display and a keypad.|Objective|
 ||Should the machine print bill of all the items purchased?|Yes, the user should receive a bill.|Function|
 ||Should the machine be waterproof? |Yes.|Function|
-||Do you want to add any other specifications? |Yes, I want the machine  to have sensor so that it can indicate on and off.|Function|
+||Do you want to add any other specifications? |Yes, I want the machine  to have sensor for indication.|Function|
