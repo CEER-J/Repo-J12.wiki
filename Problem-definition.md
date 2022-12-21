@@ -11,3 +11,5 @@ desired by the customers.
 ||What should be the dimension of the machine?|1feet 1feet 1feet|Constraint|
 ||What should be the cost of the machine?|Around 3000|Constraint|
 ||Do you want machine be user friendly?|Yes machine shoud be user friendly|Objective|
+||What should be the weight of the machine?|Light weight|Objective|
+||
