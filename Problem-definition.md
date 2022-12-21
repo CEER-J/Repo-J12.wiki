@@ -32,14 +32,6 @@ desired by the customers.
 |5|The machine should be made of acrylic sheet and cardboard|
 |6|The machine be able to kept outdoor and indoor|
 
-## Identifying Constraints
-
-|Sl.No|Constraints|
-|-----|----------|
-|1|The machine should be black and white in colour|
-|2|The machine should be make within 3 months|
-|3|The dimension of the machine should 1 cubic feet|
-|4|The cost of the machine should till Rs.3000|
 
 
 
