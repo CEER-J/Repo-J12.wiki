@@ -22,10 +22,10 @@ desired by the customers.
 |14|When do you want us to deliver this machine?|Within 3 months.|Constraint|
 |15|Do you want to add any other specifications?|Yes, I want the machine  to have sensor for indication.|Function|
 |16|Do you want the machine to be of a specific colour?|Yes, I want the machine to be black and white in colour.|Constraint|
-### Identified Client's objectives
+### Identifying Client's objectives.
 |SL.no|Objectives|
 |-----|----------|
 |1|The machine should be fully automatic|
 |2|The machine should be portable?|
-|3|Light weight|What should be the weight of the machine?|
-|4|User friendly |Do you want machine should be user friendly?
+|3|Light weight|What should be the weight of the machine|
+|4|User friendly |Do you want the machine to be user friendly?
