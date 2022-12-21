@@ -27,7 +27,7 @@ desired by the customers.
 |-----|----------|
 |1|The machine should be fully automatic|
 |2|The machine should be portable|
-|3|Light weight|What should be the weight of the machine|
+|3|The machine should have light weight|What should be the weight of the machine|
 |4|The machine should be user friendly|
 |5|The machine should be made from acrylic sheet and cardboard|
-|6|
+|6|The machine be able to place in outdoor and indoor|
