@@ -1,6 +1,6 @@
 # Problem definition
 ## Need statement:
- Automatic Dispensing Machine:A retail store at Belagavi wants to set up multiple vending machines.But lacks the development of an automatic dispensing system.A retail store owner wants a machine that can automatically dispense the components in required quantities as
+ Automatic Dispensing Machine: A retail store at Belagavi wants to set up multiple vending machines.But lacks the development of an automatic dispensing system.A retail store owner wants a machine that can automatically dispense the components in required quantities as
 desired by the customers.
 ## Questions and Answers:
 |SL.no|Questions|Answers|Objectives/Functions/Constraints|
