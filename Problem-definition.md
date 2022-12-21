@@ -21,7 +21,7 @@ desired by the customers.
 |13|Should the machine be waterproof? |Yes.|Function|
 |14|When do you want us to deliver this machine?|Within 3 months.|Constraint|
 |15|Do you want to add any other specifications?|Yes, I want the machine  to have sensor for indication.|Function|
-|16|Do you want any specific colour in the machine|Yes,I want the machine in black and white colour|Constraint|
+|16|Do you want the machine to be of a specific colour?|Yes, I want the machine to be black and white in colour.|Constraint|
 ### Identified Client's objectives
 |SL.no|Objectives|
 |-----|----------|
