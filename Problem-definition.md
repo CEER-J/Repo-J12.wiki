@@ -25,12 +25,10 @@ desired by the customers.
 ### Identifying Client's objectives.
 |SL.no|Objectives|
 |-----|----------|
-|1|The machine should be fully automatic|
-|2|The machine should be portable|
-|3|The machine should be light weight|What should be the weight of the machine|
-|4|The machine should be user friendly|
-|5|The machine should be made of acrylic sheet and cardboard|
-|6|The machine should be able to kept outdoor and indoor|
+|1|The machine should be light weight|What should be the weight of the machine|
+|2|The machine should be user friendly|
+|3|The machine should be made of acrylic sheet and cardboard|
+|4|The machine should be able to kept outdoor and indoor|
 ## Problem definition: 2.1
 Design an automated chocolate dispensing machine made of acrylic sheet and cardboard. The machine should be portable, user friendly and of light weight.
 ## Identifying client's constraints. 
@@ -52,7 +50,7 @@ Design an automated dispensing machine of dimensions 1feet×1feet×1feet within 
 |5|The machine is waterproof|
 |6|The machine having sensors to detect|
 ## Problem definition: 2.3
-Design an fully automated machine which can make use of sunlight as a replacement for electricity when kept outdoor. The machine should be able to produce a bill which consists details of the purchased Items. The machine should have sensors and should be waterproof.
+Design an fully automated machine which can make use of sunlight as a replacement for electricity when kept outdoor. The machine should be able to produce a bill which consists details of the purchased Items. The machine should have sensors to indicate on or off and should be waterproof.
 
 
 
