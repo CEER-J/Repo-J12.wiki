@@ -31,6 +31,7 @@ desired by the customers.
 |4|The machine should be user friendly|
 |5|The machine should be made of acrylic sheet and cardboard|
 |6|The machine should be able to kept outdoor and indoor|
+## Problem definition:2.1
 
 
 
