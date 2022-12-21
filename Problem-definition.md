@@ -40,5 +40,16 @@ Design an automated chocolate dispensing machine made of acrylic sheet and cardb
 |2|The cost should be 3000|
 |3|The machine should be delivered within three months|
 |4|The machine should be of black and white colour|
+## Identifying Functions.
+|Sl.no|Functions|
+|-----|----------|
+|1|The machine is fully automatic|
+|2|The machine is easily portable|
+|3|The machine is able to making energy from the sunlight|
+|4|The machine can give bill slip to user|
+|5|The machine is waterproof|
+|6|The machine having sensors to detect|
+
+
 
 
