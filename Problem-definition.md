@@ -31,8 +31,6 @@ desired by the customers.
 |4|The machine should be user friendly|
 |5|The machine should be made of acrylic sheet and cardboard|
 |6|The machine should be able to kept outdoor and indoor|
-##Problem definition 1.1
-Design a automated chocolate dispensing machine made of acrylic sheet and cardboard. The machine should be portable, user friendly and of light weight.
 
 
 
