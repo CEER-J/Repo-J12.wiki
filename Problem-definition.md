@@ -6,19 +6,19 @@ desired by the customers.
 |SL.no|Questions|Answers|Objectives/Functions/Constraints|
 |-----|---------|-------|--------------------------------|
 |1|What kind of dispensing machine are you looking for?|Iam looking for a chocolate dispensing machine.|Objective|
-||What kind of materials do you want to be used?|Acrylic sheets and cardboard.|Objective|
-||What kind of shape do you prefer?|Cube|Objective|
-||Do yo want the machine to be fully automated or semi automated?|Fully Automated.|Function|
-||Do you want machine to be fixed or portable?|I want it to be portable.|Function|
-||Where do you want the machine to be placed?|I should be able to place it indoor as well as outdoor.|Objective|
-||Should the machine be able to absorb sunrays?|Yes, the machine should be able to make use of sunlight when placed outdoor|Function|
-||What should be the dimension of the machine?|1feet×1feet×1feet|Constraint|
-||What should be the cost of the machine?|Around ₹3000|Constraint|
-||Do you want the machine to be user friendly?|Yes, the machine shoud be user friendly.|Objective|
-||What should be the weight of your machine?|Light weight.|Objective|
-||Do you want the machine to display descriptions of the item?|Yes, the machine should have display and a keypad.|Objective|
-||Should the machine print bill of all the items purchased?|Yes, the user should receive a bill.|Function|
-||Should the machine be waterproof? |Yes.|Function|
-||When do you want us to deliver this machine?|Within 3 months.|Constraint|
-||Do you want to add any other specifications?|Yes, I want the machine  to have sensor for indication.|Function|
-||Do you want any specific colour in the machine|Yes,I want the machine in black and white colour|Constraint|
+|2|What kind of materials do you want to be used?|Acrylic sheets and cardboard.|Objective|
+|3|What kind of shape do you prefer?|Cube|Objective|
+|3|Do yo want the machine to be fully automated or semi automated?|Fully Automated.|Function|
+|4|Do you want machine to be fixed or portable?|I want it to be portable.|Function|
+|5|Where do you want the machine to be placed?|I should be able to place it indoor as well as outdoor.|Objective|
+|6|Should the machine be able to absorb sunrays?|Yes, the machine should be able to make use of sunlight when placed outdoor|Function|
+|7|What should be the dimension of the machine?|1feet×1feet×1feet|Constraint|
+|8|What should be the cost of the machine?|Around ₹3000|Constraint|
+|9|Do you want the machine to be user friendly?|Yes, the machine shoud be user friendly.|Objective|
+|10|What should be the weight of your machine?|Light weight.|Objective|
+|11|Do you want the machine to display descriptions of the item?|Yes, the machine should have display and a keypad.|Objective|
+|12|Should the machine print bill of all the items purchased?|Yes, the user should receive a bill.|Function|
+|13|Should the machine be waterproof? |Yes.|Function|
+|14|When do you want us to deliver this machine?|Within 3 months.|Constraint|
+|15|Do you want to add any other specifications?|Yes, I want the machine  to have sensor for indication.|Function|
+|16|Do you want any specific colour in the machine|Yes,I want the machine in black and white colour|Constraint|
