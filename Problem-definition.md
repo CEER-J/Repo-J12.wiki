@@ -51,6 +51,13 @@ Design an automated dispensing machine of dimensions 1feet×1feet×1feet within 
 |4|The machine can give bill slip to user|
 |5|The machine is waterproof|
 |6|The machine having sensors to detect|
+## Problem definition: 2.3
+Design an fully automated machine which can make use of sunlight as a replacement for electricity when kept outdoor. The machine should be able to produce a bill which consists details of the purchased Items. The machine should have sensors and should be waterproof.
+
+
+
+
+
 
 
 
