@@ -7,6 +7,7 @@ desired by the customers.
 |-----|---------|-------|--------------------------------|
 |1|What kind of dispensing machine are you looking for?|Iam looking for a chocolate dispensing machine.|Objective|
 ||Do yo want the machine to be fully automated or semi automated?|Fully Automated.|Function|
+||What kind of materials do you want to be used?|Acrylic sheet ls and cardboard.|Objective
 ||Do you want machine to be fixed or portable?|I want it to be portable.|Function|
 ||What should be the dimension of the machine?|1feet×1feet×1feet|Constraint|
 ||What should be the cost of the machine?|Around ₹3000|Constraint|
