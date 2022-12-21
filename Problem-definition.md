@@ -10,3 +10,4 @@ desired by the customers.
 ||Do you want machine should be fixed or portable?|Portable|Function|
 ||What should be the dimension of the machine?|1feet 1feet 1feet|Constraint|
 ||What should be the cost of the machine?|Around 3000|Constraint|
+||Do you want machine be user friendly?|Yes machine shoud be user friendly|Objective|
