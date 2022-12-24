@@ -10,7 +10,12 @@
 |5|The machine is waterproof|
 |6|The machine can give bill slip to user|
 
+## Function Tree
 
+![Screenshot 2022-12-24 160546](https://user-images.githubusercontent.com/120316628/209432493-4f500139-ad95-4ee5-bc5a-673f7bc0efb2.png)
+ Function Tree
+
+   
 ## Morphological Chart
 |SL.No.|Sub-functions|Means-1|Means-2|Means-3|Means-4|
 |------|-------------|-------|-------|-------|-------|
@@ -21,5 +26,4 @@
 |5|Payment mode|Scan QR![scan-qr-code](https://user-images.githubusercontent.com/120356312/209430520-3a10f5ce-564c-44a6-8a24-76978f9824d4.jpg)|Coins![indian-currency-of-different-denominations-can-be-used-as-background](https://user-images.githubusercontent.com/120356312/209430601-22ecaafb-9ddb-43f6-9d5a-a3e6c3d252d0.jpg)|Bank transfer![article-2559761-attachment-35](https://user-images.githubusercontent.com/120356312/209430674-dcfc8d30-02cf-4491-861b-ba9a5e176bce.jpeg)|Cash![41295551_thumb5_690x400](https://user-images.githubusercontent.com/120356312/209430689-e3278721-3056-4afb-ae58-77c1abf8305d.jpg)|
 |6|Bill|Reciept![1000_F_211494142_xekWE4XQFoBrF4dex1DQKc7xBBon1HYo](https://user-images.githubusercontent.com/120356312/209430771-ffa175ca-e48e-42fe-94f2-0be90ff4b7e8.jpg)|SMS![smartmockups_joqc6rvx](https://user-images.githubusercontent.com/120356312/209430725-c289babe-2ce5-4635-a44e-b47715884735.png)|Display![images (5)](https://user-images.githubusercontent.com/120356312/209431435-fc62a41f-fdb8-48af-a38f-8d7ac8958da1.jpeg)|System generated voice![1200px-Logitech-usb-speakers](https://user-images.githubusercontent.com/120356312/209430738-4400bb09-1ee5-4227-a7ec-884ae1fadb52.jpg)|
 
-# *Function Tree*
-![Screenshot 2022-12-24 160546](https://user-images.githubusercontent.com/120316628/209432352-622e28c0-f662-4fc6-a4b0-1dcf7cfb169f.png)
+
