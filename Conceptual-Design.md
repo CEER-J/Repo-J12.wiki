@@ -1,4 +1,5 @@
 
+
 ## 3.1 Establishing the functions:
 |Sl no|functions|
 |-----|---------|
@@ -14,7 +15,7 @@
 |SL.No.|Sub-functions|Means-1|Means-2|Means-3|Means-4|
 |------|-------------|-------|-------|-------|-------|
 |1|External material|Plywood|Cardboard|Acrylic sheet|Foam|
-|2|Storage containers|Plastic ![plastic-container-for-food](https://user-images.githubusercontent.com/120356312/209430027-244fae5b-dc86-47ed-b517-fd0baa5c46a7.jpg)|Glass containers|Steel containers|Aluminium containers|
+|2|Storage containers|Plastic ![plastic-container-for-food](https://user-images.githubusercontent.com/120356312/209430027-244fae5b-dc86-47ed-b517-fd0baa5c46a7.jpg)|Glass container ![ikea-365-food-container-large-rectangular-glass__0711437_pe728253_s5](https://user-images.githubusercontent.com/120356312/209430071-80621685-0e96-4f43-a849-3889a6c1d737.jpg) |Steel containers|Aluminium containers|
 |3|Sensors|Sound sensors|Ultrasonic sensors|IR sensors||
 |4|Structure|Cylindrical|Cube|Cuboid|Dome|
 |5|Payment mode|Scan QR|Coins|Bank transfer|Cash|
