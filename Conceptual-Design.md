@@ -17,9 +17,10 @@
 |1|External material|Plywood |Cardboard|Acrylic sheet|Foam|
 |2|Storage containers|Plastic boxes ![plastic-container-for-food](https://user-images.githubusercontent.com/120356312/209430027-244fae5b-dc86-47ed-b517-fd0baa5c46a7.jpg)|Glass container ![ikea-365-food-container-large-rectangular-glass__0711437_pe728253_s5](https://user-images.githubusercontent.com/120356312/209430071-80621685-0e96-4f43-a849-3889a6c1d737.jpg) |Steel containers ![40183414-6_8-bb-home-stainless-steel-deep-dabbastorage-container-no-13-diamond](https://user-images.githubusercontent.com/120356312/209430211-dab2dcd9-c8d2-457b-8abc-bb35c94efaad.jpg)|Aluminium containers ![31SO0MoH3GL](https://user-images.githubusercontent.com/120356312/209430232-683f33f9-758f-4f4c-8607-c3dd4fbc040c.jpg)|
 |3|Sensors|Sound sensors ![71QaViAvTEL _SL1500_](https://user-images.githubusercontent.com/120356312/209430275-7dc85923-745c-4bbb-ba00-5d47ded637de.jpg)|Ultrasonic sensors ![ultrasonic-sensor-500x500](https://user-images.githubusercontent.com/120356312/209430379-23c313e7-23e1-4b2a-9785-7439193a2828.jpg)|IR sensors ![IR-sensor-Module-2](https://user-images.githubusercontent.com/120356312/209430344-a4b62f07-6242-4404-9aad-d8879cf8631b.jpg)||
-|4|Structure|Cylindrical ![paper-cylinder-vector-sleeve-image-260nw-550008760](https://user-images.githubusercontent.com/120356312/209430430-480c62cb-3801-451c-8f37-a9826994ea7c.jpg)|Cube|Cuboid|Dome|
+|4|Structure|Cylindrical ![paper-cylinder-vector-sleeve-image-260nw-550008760](https://user-images.githubusercontent.com/120356312/209430430-480c62cb-3801-451c-8f37-a9826994ea7c.jpg)|Cube ![cube-shape-design-vector-18756127](https://user-images.githubusercontent.com/120356312/209430465-71c1b6d2-278e-4f9d-b370-8f719555379b.jpg)|Cuboid|Dome|
 |5|Payment mode|Scan QR|Coins|Bank transfer|Cash|
 |6|Bill|Reciept|SMS|Display|System generated voice|
+
 
 
 
