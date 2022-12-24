@@ -14,8 +14,10 @@
 ## Morphological Chart
 |SL.No.|Sub-functions|Means-1|Means-2|Means-3|Means-4|
 |------|-------------|-------|-------|-------|-------|
-|1|External material|Plywood|Cardboard|Acrylic sheet|Foam|
-|2|Storage containers|Plastic ![plastic-container-for-food](https://user-images.githubusercontent.com/120356312/209430027-244fae5b-dc86-47ed-b517-fd0baa5c46a7.jpg)|Glass container ![ikea-365-food-container-large-rectangular-glass__0711437_pe728253_s5](https://user-images.githubusercontent.com/120356312/209430071-80621685-0e96-4f43-a849-3889a6c1d737.jpg) |Steel containers|Aluminium containers|
+|1|External material|Plywood |Cardboard|Acrylic sheet|Foam|
+|2|Storage containers|Plastic boxes ![plastic-container-for-food](https://user-images.githubusercontent.com/120356312/209430027-244fae5b-dc86-47ed-b517-fd0baa5c46a7.jpg)|Glass container ![ikea-365-food-container-large-rectangular-glass__0711437_pe728253_s5](https://user-images.githubusercontent.com/120356312/209430071-80621685-0e96-4f43-a849-3889a6c1d737.jpg) |Steel containers 
+![40183414-6_8-bb-home-stainless-steel-deep-dabbastorage-container-no-13-diamond](https://user-images.githubusercontent.com/120356312/209430121-c21385a8-2774-4661-9b19-a7b1686fe0f7.jpg)
+|Aluminium containers|
 |3|Sensors|Sound sensors|Ultrasonic sensors|IR sensors||
 |4|Structure|Cylindrical|Cube|Cuboid|Dome|
 |5|Payment mode|Scan QR|Coins|Bank transfer|Cash|
