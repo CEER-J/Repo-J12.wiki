@@ -34,7 +34,7 @@ Design an automated chocolate dispensing machine made of acrylic sheet and cardb
 ## Identifying client's constraints. 
 |SL.no|Constraints|
 |-----|-----------|
-|1|The dimension of machine should be 1 feet*1feet*1 feet|
+|1|The dimension of machine should be 1 cubic feet|
 |2|The cost should be 3000|
 |3|The machine should be delivered within three months|
 |4|The machine should be of black and white colour|
