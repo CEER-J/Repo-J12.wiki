@@ -14,7 +14,7 @@
 |------|-------------|-------|-------|-------|-------|
 |1|External material|Plywood|Cardboard|Acrylic sheet|Foam|
 |2|Storage containers|Plastic boxes|Glass containers|Steel containers|Aluminium containers|
-|3|Sensors|Sound sensors|Ultrasonic sensor|IR sensor||
+|3|Sensors|Sound sensors|Ultrasonic sensors|IR sensors||
 |4|Structure|Cylindrical|Cube|Cuboid|Dome|
 |5|Payment mode|Scan QR|Coins|Bank transfer|Cash|
 |6|Bill|Reciept|SMS|Display|System generated voice|
